@@ -2,7 +2,7 @@ name: Daily USD-INR Exchange Rate Monitor
 
 on:
   schedule:
-    - cron: '0 8 * * *'
+    - cron: '0 19 * * *'
       timezone: "America/New_York"
 
   workflow_dispatch:
