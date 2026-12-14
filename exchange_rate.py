@@ -6,7 +6,7 @@ from datetime import date, timedelta
 from email.message import EmailMessage
 
 API = "https://api.frankfurter.dev/v2/rate/usd/inr"
-RECIPIENT = "spodishe@gmu.edu"
+RECIPIENT = os.environ["SMTP_USER"]
 THRESHOLDS = [95, 97, 100]
 
 
